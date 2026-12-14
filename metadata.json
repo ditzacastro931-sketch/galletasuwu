@@ -1,0 +1,8 @@
+{
+  "name": "La Galletería",
+  "description": "Menú artesanal y tienda en línea de galletas gourmet recién horneadas de La Galletería.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
